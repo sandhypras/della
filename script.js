@@ -238,6 +238,7 @@ $("#wishJar").addEventListener("click", () => {
 
 // Pemutar lagu asli; browser tetap meminta interaksi pengguna sebelum audio boleh dimulai.
 const loveSong = $("#loveSong");
+if (loveSong) loveSong.loop = true;
 function toggleMusic() {
   if (!loveSong) return;
   playing = loveSong.paused;
