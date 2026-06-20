@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7f8" />
+    <meta name="description" content="Hadiah ulang tahun penuh cinta dari Sandy untuk Della Sekar Ayuningtyas." />
+    <meta property="og:title" content="Selamat Ulang Tahun, Della ❤️" />
+    <meta property="og:description" content="Sebuah kejutan kecil dari Sandy, dibuat khusus untuk Della Sekar Ayuningtyas." />
+    <meta property="og:type" content="website" />
+    <title>Untuk Della, di Hari Spesialmu ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&family=Parisienne&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="content-locked">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <div class="loader-heart" aria-hidden="true">♥</div>
+      <p>Menyiapkan kejutan untuk orang spesial...</p>
+      <div class="loader-line"><span></span></div>
+    </div>
+
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div id="heartField" aria-hidden="true"></div>
+
+    <section class="birthday-gate" id="birthdayGate" aria-live="polite">
+      <div class="gate-card">
+        <p class="eyebrow">Kejutan ini akan terbuka pada waktunya</p>
+        <h2>Untuk<br /><em>Della</em></h2>
+        <p class="gate-copy">Tunggu sampai 25 Juni tiba. Setelah timer selesai, pesan cinta ini baru bisa dibuka.</p>
+        <div class="gate-countdown">
+          <div><strong id="gateDays">000</strong><span>Hari</span></div>
+          <i>:</i>
+          <div><strong id="gateHours">00</strong><span>Jam</span></div>
+          <i>:</i>
+          <div><strong id="gateMinutes">00</strong><span>Menit</span></div>
+          <i>:</i>
+          <div><strong id="gateSeconds">00</strong><span>Detik</span></div>
+        </div>
+        <p class="gate-date">25 Juni 2026</p>
+        <button class="gate-open" id="gateOpen" type="button">Buka Sekarang ❤️</button>
+        <small>25 Juni — ulang tahunmu dan hari kita</small>
+      </div>
+    </section>
+
+    <header class="topbar">
+      <a class="monogram" href="#home" aria-label="Kembali ke awal">D<span>♥</span></a>
+      <nav aria-label="Navigasi utama">
+        <a href="#memories">Kenangan</a>
+        <a href="#letter">Pesan</a>
+        <a href="#moment">Video</a>
+        <a href="#reasons">Tentangmu</a>
+      </nav>
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="Putar musik" aria-pressed="false">
+        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music-label">Putar lagu kita</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="orb orb-one" aria-hidden="true"></div>
+        <div class="orb orb-two" aria-hidden="true"></div>
+        <figure class="hero-memory hero-memory-left parallax-photo" data-depth="-0.018" aria-hidden="true">
+          <img src="assets/photos/memory-06.jpg" alt="" />
+          <figcaption>dua hati, satu cerita <span>♡</span></figcaption>
+        </figure>
+        <figure class="hero-memory hero-memory-right parallax-photo" data-depth="0.024" aria-hidden="true">
+          <img src="assets/photos/memory-02.jpg" alt="" />
+          <figcaption>our favorite day <span>25.06</span></figcaption>
+        </figure>
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Sebuah perayaan kecil untuk manusia favoritku</p>
+          <h1 aria-label="Selamat Ulang Tahun Della Sekar Ayuningtyas">
+            <span class="script-mark reveal">to my love,</span>
+            <span id="typingTitle"></span><span class="caret" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-sub reveal">Hari ini adalah hari spesial karena Della, seseorang yang paling berarti dalam hidupku, lahir ke dunia.</p>
+          <a class="primary-button reveal" href="#letter"> <span>Buka Pesan Spesial</span><span aria-hidden="true">↘</span> </a>
+        </div>
+        <div class="hero-seal reveal" aria-hidden="true"><span>25 • 06 • FOREVER</span><b>♥</b></div>
+        <a class="scroll-hint" href="#memories"><span>Scroll untuk membuka cerita kita</span><i></i></a>
+      </section>
+
+      <section class="section reasons" id="reasons">
+        <div class="reasons-intro reveal">
+          <p class="eyebrow">Kalau aku harus menjawab pertanyaan sederhana</p>
+          <h2>Kenapa harus<br /><em>kamu?</em></h2>
+          <p>Karena ada begitu banyak hal kecil yang mungkin tak kamu sadari, tapi selalu berhasil membuatku jatuh cinta lagi.</p>
+        </div>
+        <div class="reason-stack">
+          <article class="reason-card reveal tilt-card" tabindex="0">
+            <figure class="reason-photo"><img src="assets/photos/memory-03.jpg" loading="lazy" alt="Della tersenyum manis" /></figure>
+            <span>01</span>
+            <div class="reason-symbol">☀</div>
+            <h3>Cara kamu tersenyum</h3>
+            <p>Entah bagaimana, dunia terasa jauh lebih ramah setiap kali kamu tersenyum.</p>
+            <small>geser kursor di sini</small>
+          </article>
+          <article class="reason-card reveal tilt-card" tabindex="0">
+            <figure class="reason-photo"><img src="assets/photos/memory-04.jpg" loading="lazy" alt="Kolase ekspresi lucu Della" /></figure>
+            <span>02</span>
+            <div class="reason-symbol">☁</div>
+            <h3>Cara kamu mendengarkan</h3>
+            <p>Kamu membuat cerita paling remeh sekalipun terasa layak untuk didengar.</p>
+            <small>hal kecil, rasa besar</small>
+          </article>
+          <article class="reason-card reveal tilt-card" tabindex="0">
+            <figure class="reason-photo"><img src="assets/photos/memory-05.jpg" loading="lazy" alt="Della tampil anggun" /></figure>
+            <span>03</span>
+            <div class="reason-symbol">✦</div>
+            <h3>Cara kamu menjadi kamu</h3>
+            <p>Tidak perlu menjadi siapa-siapa. Versi dirimu yang sekarang sudah sangat kusayangi.</p>
+            <small>my favorite person</small>
+          </article>
+          <article class="reason-card reveal tilt-card" tabindex="0">
+            <figure class="reason-photo"><img src="assets/photos/memory-06.jpg" loading="lazy" alt="Sandy dan Della dalam satu foto" /></figure>
+            <span>04</span>
+            <div class="reason-symbol">⌂</div>
+            <h3>Rasa pulang itu</h3>
+            <p>Di dekatmu, aku tak perlu menjelaskan banyak hal untuk merasa dimengerti.</p>
+            <small>home is a person</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="section memories" id="memories">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Potongan waktu yang ingin kusimpan selamanya</p>
+          <h2>Galeri <em>kita</em></h2>
+          <p>Enam potongan cerita Sandy dan Della—momen sederhana yang rasanya ingin disimpan selamanya.</p>
+        </div>
+        <div class="gallery-wrap reveal">
+          <button class="slider-arrow prev" type="button" aria-label="Foto sebelumnya">←</button>
+          <div class="gallery-track" id="galleryTrack" tabindex="0">
+            <button class="photo-card landscape" data-index="0" type="button">
+              <img src="assets/photos/memory-01.jpg" loading="lazy" alt="Sandy dan Della bercanda bersama" /><span><b>01</b> Kita, apa adanya</span>
+            </button>
+            <button class="photo-card tall" data-index="1" type="button">
+              <img src="assets/photos/memory-02.jpg" loading="lazy" alt="Sandy dan Della bergandengan tangan di pantai" /><span><b>02</b> Langkah yang sama</span>
+            </button>
+            <button class="photo-card" data-index="2" type="button">
+              <img src="assets/photos/memory-03.jpg" loading="lazy" alt="Potret Della tersenyum" /><span><b>03</b> Senyum favoritku</span>
+            </button>
+            <button class="photo-card tall collage-photo" data-index="3" type="button">
+              <img src="assets/photos/memory-04.jpg" loading="lazy" alt="Kolase ekspresi lucu Della" /><span><b>04</b> Empat kali lebih gemas</span>
+            </button>
+            <button class="photo-card" data-index="4" type="button">
+              <img src="assets/photos/memory-05.jpg" loading="lazy" alt="Della mengenakan busana adat" /><span><b>05</b> Anggunnya kamu</span>
+            </button>
+            <button class="photo-card tall" data-index="5" type="button">
+              <img src="assets/photos/memory-06.jpg" loading="lazy" alt="Sandy dan Della mengenakan busana adat" /><span><b>06</b> Satu frame, dua hati</span>
+            </button>
+          </div>
+          <button class="slider-arrow next" type="button" aria-label="Foto berikutnya">→</button>
+        </div>
+        <p class="drag-note reveal"><span>←</span> geser perlahan <span>→</span></p>
+      </section>
+
+      <section class="section letter-section" id="letter">
+        <div class="letter-decoration" aria-hidden="true">love<br />letter</div>
+        <article class="love-letter reveal">
+          <div class="letter-top"><span>Untuk kamu,</span><span>Dengan seluruh hatiku</span></div>
+          <div class="letter-body">
+            <p class="dear">Halo Della Sekar Ayuningtyas ❤️</p>
+            <p>Selamat ulang tahun untuk orang yang selalu membuat hariku lebih berwarna.</p>
+            <p>Terima kasih telah hadir dalam hidupku, menjadi tempat cerita, tempat pulang, dan alasan untuk tersenyum setiap hari.</p>
+            <p>Semoga di usia yang baru ini semua impianmu tercapai, kesehatan selalu menyertaimu, dan kebahagiaan tidak pernah meninggalkanmu.</p>
+            <p>Aku berharap kita bisa terus bersama melewati banyak cerita indah, tertawa bersama, dan saling mendukung dalam setiap langkah.</p>
+            <p>Aku sayang kamu hari ini, besok, dan seterusnya. ❤️</p>
+          </div>
+          <div class="signature">selalu milikmu, <strong>Sandy</strong></div>
+        </article>
+      </section>
+
+      <section class="section moment-section" id="moment">
+        <div class="moment-copy reveal">
+          <p class="eyebrow">Potongan kecil yang ingin kuputar berkali-kali</p>
+          <h2>A Moment<br /><em>For U</em></h2>
+          <p>Karena kadang, satu video kecil bisa menyimpan rasa yang susah dijelaskan dengan kata-kata.</p>
+        </div>
+        <div class="moment-cinema reveal">
+          <div class="film-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="video-frame">
+            <video id="momentVideo" src="assets/videos/moment-for-u.mp4" preload="metadata" playsinline poster="assets/photos/memory-02.jpg"></video>
+            <button class="video-play" id="videoPlay" type="button" aria-label="Putar video A Moment For U">
+              <span>▶</span>
+            </button>
+            <div class="video-shine" aria-hidden="true"></div>
+          </div>
+          <div class="video-caption">
+            <span>25.06</span>
+            <p>Kalau rindu punya bentuk, mungkin ia akan seperti momen ini.</p>
+            <button class="video-sound" id="videoSound" type="button" aria-label="Aktifkan suara video">suara: off</button>
+          </div>
+          <div class="video-progress" aria-hidden="true"><span id="videoProgress"></span></div>
+        </div>
+      </section>
+
+      <section class="wish-section" id="wishes">
+        <div class="wish-copy reveal">
+          <p class="eyebrow">A little jar of wishes</p>
+          <h2>Ambil satu<br /><em>harapan untukmu</em></h2>
+          <p>Aku menyimpan banyak doa baik untukmu di sini. Tekan toplesnya dan lihat satu per satu.</p>
+        </div>
+        <div class="wish-stage reveal">
+          <button class="wish-jar" id="wishJar" type="button" aria-label="Ambil satu harapan">
+            <span class="jar-lid"></span><span class="jar-glass"></span> <i style="--x: 20%; --y: 25%; --r: -12deg">♥</i><i style="--x: 57%; --y: 18%; --r: 14deg">✦</i><i style="--x: 37%; --y: 48%; --r: 8deg">♡</i
+            ><i style="--x: 67%; --y: 58%; --r: -18deg">♥</i><i style="--x: 19%; --y: 70%; --r: 10deg">✦</i>
+            <strong>tap me</strong>
+          </button>
+          <article class="wish-note" id="wishNote" aria-live="polite">
+            <span>Harapan #01</span>
+            <p>Semoga langkahmu selalu dipertemukan dengan hal-hal yang membuat hatimu tenang.</p>
+            <small>Dengan penuh cinta, aku ♡</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="surprise-section" id="surprise">
+        <div class="gift-box reveal" aria-hidden="true"><span class="gift-bow">♡</span><span class="gift-lid"></span><span class="gift-body"></span></div>
+        <p class="eyebrow reveal">Satu hal terakhir...</p>
+        <h2 class="reveal">Ada sesuatu<br /><em>untukmu</em></h2>
+        <button class="surprise-button reveal" id="surpriseButton" type="button">Klik untuk Kejutan <span>🎁</span></button>
+        <p class="surprise-message" id="surpriseMessage">Della Sekar Ayuningtyas, aku akan selalu memilihmu,<br /><em>setiap hari.</em> ❤️</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-heart">♥</div>
+      <p>Dibuat dengan ❤️, khusus untuk <span id="partnerName">Della Sekar Ayuningtyas</span></p>
+      <small>© <span id="year"></span> — our little universe</small>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox">
+      <button class="lightbox-close" type="button" aria-label="Tutup foto">×</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Foto sebelumnya">←</button>
+      <figure>
+        <img src="" alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Foto berikutnya">→</button>
+    </dialog>
+
+    <audio id="loveSong" src="assets/audio/one-call-away.mp3" preload="auto" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
