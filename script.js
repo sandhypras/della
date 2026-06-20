@@ -277,13 +277,21 @@ const videoSound = $("#videoSound");
 const videoProgress = $("#videoProgress");
 if (momentVideo && videoPlay) {
   momentVideo.muted = true;
+  let resumeMusicAfterVideo = false;
   const syncVideoState = () => {
     videoFrame.classList.toggle("playing", !momentVideo.paused);
     videoPlay.setAttribute("aria-label", momentVideo.paused ? "Putar video A Moment For U" : "Jeda video A Moment For U");
   };
+  const resumeBackgroundSong = () => {
+    if (resumeMusicAfterVideo && loveSong?.paused) {
+      resumeMusicAfterVideo = false;
+      toggleMusic();
+    }
+  };
   const toggleVideo = () => {
     if (momentVideo.paused) {
-      if (playing) toggleMusic();
+      resumeMusicAfterVideo = Boolean(loveSong && !loveSong.paused);
+      if (resumeMusicAfterVideo) toggleMusic();
       momentVideo.play();
     } else {
       momentVideo.pause();
@@ -292,8 +300,14 @@ if (momentVideo && videoPlay) {
   videoPlay.addEventListener("click", toggleVideo);
   momentVideo.addEventListener("click", toggleVideo);
   momentVideo.addEventListener("play", syncVideoState);
-  momentVideo.addEventListener("pause", syncVideoState);
-  momentVideo.addEventListener("ended", syncVideoState);
+  momentVideo.addEventListener("pause", () => {
+    syncVideoState();
+    resumeBackgroundSong();
+  });
+  momentVideo.addEventListener("ended", () => {
+    syncVideoState();
+    resumeBackgroundSong();
+  });
   momentVideo.addEventListener("timeupdate", () => {
     const percent = momentVideo.duration ? (momentVideo.currentTime / momentVideo.duration) * 100 : 0;
     videoProgress.style.width = `${percent}%`;
